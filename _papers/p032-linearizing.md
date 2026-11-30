@@ -1,7 +1,7 @@
 ---
 layout: paper
 type: preprint
-arxiv: "2507.07220 "
+arxiv: "2507.07220"
 authors: 
     - zvi
     - jessica

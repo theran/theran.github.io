@@ -6,7 +6,7 @@ authors:
     - bob
     - shlomo
     - louis
-    - martin
+    - winter
 title: The stress-flex conjecture
 year: 2023
 ---
