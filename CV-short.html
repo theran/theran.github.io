@@ -248,10 +248,15 @@ bachelortheses:
         year: 2011
 departmentalservice:
     -
+        note: Undergraduate admissions
+        department: School of Mathematics and Statistics
+        institution: University of St Andrews
+        year: 2018–
+    -
         note: Research Committee
         department: School of Mathematics and Statistics
         institution: University of St Andrews
-        year: 2016–
+        year: 2016–2017
     -
         note: Graduate student representative
         department: Department of Computer Science
@@ -304,6 +309,37 @@ conferencerefereeing:
     - Fall Workshop on Computational Geometry (FWCG) (sub-referee)
     - Intl. Sym. Algorithms and Computation (ISAAC) (sub-referee)
 funding:
+    - 
+        instrument: EPSRC Small Grant
+        title: Sample complexity for Gaussian graphical models and liftability of geometric structures
+        year: 2025–2026
+        notes:
+            - "£101,418"
+            - with co-Lead A. Nixon (Lancaster)
+    -
+        instrument: ICERM Fellowship
+        title: Senior scientist in residence for the program "Geometry of materials, packings and rigid frameworks"
+        year: 2025
+        notes:
+            - "$25,000"
+    -
+        instrument: UUKi Israel Innovation and Mobility
+        title: Directed formation control problems
+        year: 2024
+        notes:
+            - Geopolitical considerations prevented mobility
+    -
+        instrument: Isaac Newton Institute Mathematical Retreats
+        title: Matroid unions and secant varieties
+        year: 2024
+        notes: 
+            - supported collaboration with F. Mohammahi (Leuven) and J. Sidman (Amherst)
+    -
+        instrument: Heilbronn small grant
+        title: "Discrete structures: algebra, combinatorics, geometry"
+        year: 2022
+        notes: 
+            - "£3100"
     -
         instrument: AScI Thematic Program
         title: Challenges in Large Geometric Structures and Big Data
@@ -337,11 +373,8 @@ funding:
 <h2>Research interests</h2>
 <div class="research-interests">
 My research focus is the rigidity theory of frameworks.
-More broadly, I'm interested in discrete geometry, combinatorics, machine learning, 
-algorithms, and the interactions between these areas.  I work on
-theoetical and applied problems.  
-{% comment %} (See <a href="/bio/">here</a>
-for a more detailed description of current projects.) {% endcomment %}
+More broadly, I'm interested in discrete geometry and  combinatorics, the 
+interaction between these and applications to problems in applied domains.
 </div>
 
 <h2>Education</h2>
@@ -388,7 +421,7 @@ for a more detailed description of current projects.) {% endcomment %}
     {% endfor %}
 </div>
 
-{% comment %} <h2>Industry positions</h2>
+<h2>Industry positions</h2>
 <div class="industry-positions">
     {% for pos in page.industrypositions %}
         <div class="position">
@@ -405,9 +438,9 @@ for a more detailed description of current projects.) {% endcomment %}
                 {% endif %} -->
         </div>
     {% endfor %}
-</div> {% endcomment %}
+</div> 
 
-{% comment %} <h2>Funding</h2>
+<h2>Funding</h2>
 <div class="funding-wrapper">
     {% for f in page.funding %}
         <div class="funding-item">
@@ -426,7 +459,7 @@ for a more detailed description of current projects.) {% endcomment %}
             </div>
         </div>
     {% endfor %}
-</div> {% endcomment %}
+</div> 
 
 <h2>Publications</h2>
 <div class="publications">
@@ -435,100 +468,12 @@ for a more detailed description of current projects.) {% endcomment %}
     {% include preprints.html %}
 </div>
 
-{% comment %} <h2>Teaching</h2>
-<div class="teaching">
-    <h2>Courses</h2>
-    <div class="courses-wrapper">
-        {% for course in page.courses %}
-            <div class="course">
-                <div class="course-yearname">
-                    <span class="course-term">{{course.term}}:</span>
-                    <span class="course-title">{{course.title}}</span>
-                    {% if course.credits %}<span class="course-crhr">({{course.credits}} cr)</span>{% elsif course.hours %}<span class="course-crhr">({{course.hours}} hr)</span>{% endif %}
-                </div>
-                <div class="course-instcomment">
-                    <span class="course-inst">{{course.institution}}</span>{% if course.comment %}, <span class="course-comment">{{course.comment}}</span>{% endif %}
-                </div>
-            </div>
-        {% endfor %}
-    </div>
-    
-    <h2>Seminars</h2>
-    <div class="seminars-wrapper">
-        {% for sem in page.seminars %}
-            <div class="seminar">
-                <div class="seminar-yearname">
-                    <span class="seminar-term">{{sem.term}}:</span>
-                    <span class="seminar-title">{{sem.title}}</span>
-                    {% if sem.credits %}<span class="seminar-crhr">({{sem.credits}} cr)</span>{% elsif sem.hours %}<span class="seminar-crhr">({{sem.hours}} hr)</span>{% endif %}
-                </div>
-                <div class="seminar-instcomment">
-                    <span class="seminar-inst">{{sem.institution}}</span>{% if sem.comment %}, <span class="seminar-comment">{{sem.comment}}</span>{% endif %}
-                </div>
-            </div>
-        {% endfor %}
-    </div>
-</div> {% endcomment %}
-
 <h2>Service</h2>
 <div class="service">
-    <h2>Dissertation committees</h2>
-    <div class="disscomm-wrapper">
-        {% for comm in page.dissertationcommittees %}
-            <div class="disscomm">
-                <div class="disscomm-yearname">
-                    <span class="disscomm-year">{{comm.year}}:</span>
-                    <span class="disscomm-student">{{comm.student}}</span>,
-                    <span class="disscomm-inst">{{comm.institution}}</span>,
-                                            <span class=discom-dept>{{comm.department}}</span>
-                </div>
-                <div class="disscomm-title">
-                    Thesis title: <span class="thesis-title">{{comm.thesistitle}}</span>
-                </div>
-            </div>
-        {% endfor %}
-    </div>
-{% comment %}         
-    <h2>Bachelor theses and projects</h2>
-    <div class="bachelortheses-wrapper">
-        {% for bt in page.bachelortheses %}
-            <div class="bachelorthesis">
-                <div class="bt-yearname">
-                    <span class="bt-year">{{bt.year}}:</span>
-                    <span class="bt-student">{{bt.student}}</span>,
-                    <span class="bt-inst">{{bt.institution}}</span>,
-                                            <span class=bt-subject>{{bt.subject}}</span>
-                </div>
-                <div class="bt-titletopic">
-                    {% if bt.thesistitle %}
-                        Thesis title: <span class="bt-title">{{bt.thesistitle}}</span>
-                    {% elsif bt.topic %}
-                        Project topic: <span class="bt-topic">{{bt.topic}}</span>
-                    {% endif %}
-                </div>
-                <div class="bt-myrole">
-                    My role: <span class="bt-role">{{bt.myrole}}</span>
-                </div>
-            </div>
-        {% endfor %}
-    </div> {% endcomment %}
+
         
-    <h2>Conference organization</h2>
-    <div class="conforg-wrapper">
-        {% for conf in page.conferenceorganization %}
-            <div class="conference">
-                <div class="conf-yearevent">
-                    <span class="conf-year">{% if conf.month %}{{conf.month}}.{% endif %}{{conf.year}}:</span>
-                    <span class="conf-event">{{conf.event}}</span>
-                </div>
-                <div class="conf-myrole">
-                    <span class="conf-role">{{conf.myrole}}</span>
-                </div>
-            </div>
-        {% endfor %}
-    </div>
     
-    {% comment %} <h2>Departmental service</h2>
+    <h2>Departmental service</h2>
     <div class="deptservice-wrapper">
         {% for svc in page.departmentalservice %}
             <div class="service">
@@ -540,22 +485,6 @@ for a more detailed description of current projects.) {% endcomment %}
         {% endfor %}
     </div>
         
-    <h2>Refereeing</h2>
-    <div class="refereeing-wrapper">
-        <div class="ref-journals">
-            <h2>Journals</h2>
-            {% for journal in page.journalrefereeing %} 
-                <span class="ref-journal">{{journal}}</span>
-            {% endfor %}
-        </div>
-        
-        <div class="ref-conferences">
-            <h2>Conferences</h2>
-            {% for conference in page.conferencerefereeing %} 
-                <span class="ref-conference">{{conference}}</span>
-            {% endfor %}
-        </div>
-    </div> {% endcomment %}
 </div>
 </div> <!-- end of cv-main -->
 <div class="cv-footer">

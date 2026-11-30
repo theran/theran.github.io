@@ -141,4 +141,16 @@ richard:
 todd:
     name: Todd Zickler
     url: http://www.eecs.harvard.edu/~zickler/
-
+martin:
+    name: Martin Winter
+    url: https://martinwintermath.github.io
+beers:
+    name: David beers
+heather:
+    name: Heather Harrington
+leygonie:
+    name: Jacob Leygonie
+uzu: 
+    name: Uzu Lim
+cam:
+    name: Cameron Millar
